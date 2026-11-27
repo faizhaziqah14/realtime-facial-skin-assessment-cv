@@ -1,0 +1,6 @@
+acne
+dryness
+enlarged_pores
+hyperpigmentation
+normal
+wrinkles
